@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trama Tools · Herramientas oficiales para Windows</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111318;
+      --card: #1a1d24;
+      --accent: #e05a47;
+      --text: #f0f2f5;
+      --muted: #a6adbb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    .subtitle { color: var(--muted); margin: 0 0 32px; }
+    .card {
+      background: var(--card);
+      border: 1px solid #2b303b;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.2rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+    a.button {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      background: var(--accent);
+      color: #fff;
+    }
+    a.button.secondary {
+      background: transparent;
+      border: 1px solid #3a4150;
+      color: var(--text);
+    }
+    footer {
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Trama Tools</h1>
+    <p class="subtitle">Herramientas externas oficiales para Windows · Trama (Live scenario creator)</p>
+
+    <div class="card">
+      <h2>Editor de escenarios</h2>
+      <p>Crea, edita y valida escenarios en formato YAML con simulador de cronología y vista previa móvil.</p>
+    </div>
+
+    <div class="card">
+      <h2>Servidor de Windows (CLI)</h2>
+      <p>Dirige partidas presenciales en red local (LAN) y cliente web directamente desde tu ordenador.</p>
+    </div>
+
+    <div class="actions">
+      <a class="button" href="https://github.com/JVal-gh/trama-tools/releases">Descargar en Releases</a>
+      <a class="button secondary" href="https://github.com/JVal-gh/trama-tools/blob/main/README_ES.md">Guía en español</a>
+      <a class="button secondary" href="https://github.com/JVal-gh/trama-tools/blob/main/README.md">English guide</a>
+    </div>
+
+    <footer>Trama · Una idea de Jonathan Valcárcel</footer>
+  </main>
+</body>
+</html>
