@@ -13,6 +13,9 @@ Editor visual para crear, editar y validar escenarios de misterio y escape room 
 - Formulario interactivo para metadatos, roles, pistas, códigos QR, fases y finales.
 - **Simulador de cronología** integrado y vista previa móvil.
 - Exportación lista para la app móvil de Trama y `TramaServer.exe`.
+- Incluye selector de idioma ES/EN con banderas en la interfaz.
+
+Consulta la **[Guía del Editor de escenarios (español)](EDITOR_GUIDE_ES.md)**.
 
 ### 2. Servidor de Trama (Windows CLI)
 Consola independiente que comparte el mismo motor `GmServerCore` que la app móvil, para dirigir partidas en red local (LAN) directamente desde un ordenador Windows.

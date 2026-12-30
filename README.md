@@ -13,6 +13,9 @@ Visual editor to create, edit, and validate mystery and escape-room scenarios in
 - Interactive form for scenario metadata, roles, clues, QR hashes, phases, and endings.
 - Built-in **timeline simulator** and phone preview.
 - Export ready for Trama mobile app and `TramaServer.exe`.
+- Includes ES/EN UI language switcher with flags.
+
+Read the **[Scenario Editor guide (English)](EDITOR_GUIDE_EN.md)**.
 
 ### 2. Trama Server (Windows CLI)
 Standalone console server sharing the same `GmServerCore` engine as the mobile app, allowing you to host a local LAN match directly from a Windows PC.
