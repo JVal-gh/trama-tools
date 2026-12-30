@@ -21,6 +21,8 @@ Standalone console server sharing the same `GmServerCore` engine as the mobile a
 TramaServer.exe --demo --web
 ```
 
+Read the **[Trama Server guide (English)](SERVER_GUIDE_EN.md)**.
+
 ## Downloads
 
 Download the latest signed/packaged builds from the **[Releases page](https://github.com/JVal-gh/trama-tools/releases)**.

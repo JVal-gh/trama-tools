@@ -21,6 +21,8 @@ Consola independiente que comparte el mismo motor `GmServerCore` que la app móv
 TramaServer.exe --demo --web
 ```
 
+Consulta la **[Guía del Servidor de Trama (español)](SERVER_GUIDE_ES.md)**.
+
 ## Descargas
 
 Descarga las últimas versiones compiladas desde la **[página de Releases](https://github.com/JVal-gh/trama-tools/releases)**.
